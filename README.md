@@ -1,0 +1,2 @@
+# plomo
+Plomo · tema Stronglify
